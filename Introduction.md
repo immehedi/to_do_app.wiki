@@ -1,0 +1,1 @@
+This is the technical documentation of Openclassrooms Project Eight which is an application to manage one’s To-do list.This documentation has couple of sections starting with the instructions of downloading process, architecture, Overview of file structure,information on all bugs that have been fixed, test case section, performance review section and ends with a conclusion note.
