@@ -4,9 +4,9 @@
 `Controller.prototype.showAll = function () {`
 ` var self = this;`
 ` self.model.read(function (data) {`
- ` self.view.render('showEntries', data);`
- ` });`
-` };`
+`  self.view.render('showEntries', data);`
+` });`
+`};`
 
 
 
