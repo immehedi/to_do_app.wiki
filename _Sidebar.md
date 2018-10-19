@@ -1,3 +1,7 @@
 1. [Home](https://github.com/immehedi/to_do_app/wiki/)
 2. [Introduction](https://github.com/immehedi/to_do_app/wiki/introduction)
 3. [Download](https://github.com/immehedi/to_do_app/wiki/download)
+4. [MVC Architecture](https://github.com/immehedi/to_do_app/wiki/download)
+5. [Testing](https://github.com/immehedi/to_do_app/wiki/download)
+6. [Bug Fixes](https://github.com/immehedi/to_do_app/wiki/download)
+7. [Performance Analysis](https://github.com/immehedi/to_do_app/wiki/download)
