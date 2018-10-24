@@ -1,5 +1,5 @@
 1. [Home](https://github.com/immehedi/to_do_app/wiki/)
-2. [Introduction](https://github.com/immehedi/to_do_app/wiki/introduction)
+2. [Introduction](https://github.com/immehedi/to_do_app/wiki/1.-Introduction)
 3. [Download](https://github.com/immehedi/to_do_app/wiki/download)
 4. [MVC Architecture](https://github.com/immehedi/to_do_app/wiki/download)
 5. [Testing](https://github.com/immehedi/to_do_app/wiki/download)
