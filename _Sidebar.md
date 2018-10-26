@@ -4,4 +4,4 @@
 3. [MVC Architecture](https://github.com/immehedi/to_do_app/wiki/3.-MVC-Architecture)
 4. [Bug Fixes](https://github.com/immehedi/to_do_app/wiki/4.-Bug-Fixes)
 5. [Testing](https://github.com/immehedi/to_do_app/wiki/5.-Testing)
-6. [Performance Analysis](https://github.com/immehedi/to_do_app/wiki/download)
+6. [Performance Analysis](https://github.com/immehedi/to_do_app/wiki/6.-Performance-Analysis)
