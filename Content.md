@@ -1,4 +1,4 @@
-***App.js***
+***app.js***
 --------------
 **Todo**
 
@@ -9,3 +9,8 @@ Parameter: `name`. The name of your new to do list.
 Methods
 
           function Todo(name) 
+
+
+***controller.js***
+------------------
+**Controller**
